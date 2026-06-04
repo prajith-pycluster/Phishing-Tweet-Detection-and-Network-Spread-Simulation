@@ -1,4 +1,4 @@
-# 🛡️ Real-Time Intelligent Spam/Phishing Tweet Classifier
+# 🛡️ Phishing Tweet Classifier
 
 An end-to-end Machine Learning and Natural Language Processing (NLP) framework designed to detect spam and phishing content on social media (specifically Twitter). By combining deep NLP text representations (TF-IDF) with engineered cybersecurity and behavioral features, the system dynamically scores incoming text for risk metrics, achieving near-perfect separation between legitimate and malicious streams.
 
