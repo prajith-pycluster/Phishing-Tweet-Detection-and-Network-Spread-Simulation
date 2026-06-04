@@ -23,9 +23,9 @@ The network achieved exceptional baseline performance when validated on the test
 *   **Legitimate Stream (Class 0) Precision / Recall:** **99.05% / 97.10%**
 *   **Phishing Stream (Class 1) Precision / Recall:** **83.33% / 93.96%**
 
-### Confusion Matrix Insights
-True Legit (0)         938                     28
-True Phish (1)           9                    140
+### Confusion Matrix Insights<br>
+True Legit (0)         938                     28<br>
+True Phish (1)           9                    140<br>
 
 *The high recall on the Phishing class (93.96%) ensures that critical network threats and social engineering attempts are caught with minimum false negatives.*
 
